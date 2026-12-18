@@ -10,7 +10,7 @@ Klikalny prototyp mobilnej aplikacji żywieniowej dla osób, które dużo się u
 - **Twój tydzień:** rozety z 7 dni i statystyki (sesje, rozeta, woda) na wykresach.
 - **Sesja:** pomodoro 25/5 z Berry czytającą książkę, wyzwania na przerwę, przerwanie i zerowanie sesji.
 - **Ściąga:** przepisy z filtrami (posiłek, czas, składnik odżywczy) oraz triki na naukę w formie krótkich artykułów.
-- **Konto:** rejestracja, logowanie, onboarding, profil, plan nauki, lista egzaminów z własnym kalendarzem.
+- **Konto:** rejestracja, logowanie, przypomnienie i zmiana hasła, usuwanie konta, onboarding, profil, plan nauki, lista egzaminów z własnym kalendarzem.
 
 ## Technicznie
 - Statyczna strona: HTML, CSS i JavaScript, bez builda i bez zależności.
