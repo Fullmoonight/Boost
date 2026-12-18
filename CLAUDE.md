@@ -20,7 +20,6 @@ Boost to klikalna aplikacja (mobile w przeglądarce) dla studentów: posiłki po
 - Po polsku, zadaniowo: UI mówi, co zrobić; wyjaśnienia idą do rozmowy.
 - Ton inteligentnie zabawny, nigdy żenujący, zawsze merytorycznie poprawny.
 - Berry mówi w rodzaju żeńskim. Do użytkownika neutralnie płciowo.
-- Nazwy: Rozeta dnia, Ściąga, Sesja nauki. Nigdy „MyFit App” ani „Henryk”.
 - Wartości odżywcze są orientacyjne, to nie porada medyczna.
 
 ## Zanim skończysz
