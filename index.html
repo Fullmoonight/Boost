@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F3F1FB">
+<title>Boost</title>
+<meta name="claude:search" content="Boost to klikalny prototyp mobilnej aplikacji żywieniowej dla osób, które dużo się uczą. Zakładasz konto, wybierasz tryb Focus, Glow albo Energia i dostajesz plan posiłków, suplementy, licznik wody oraz timer pomodoro z animowaną borówką Berry. Kolorowy układ bento w barwach borówki, koralu i jogurtu w ramce telefonu.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<meta name="description" content="Plan posiłków, suplementy i pomodoro dla osób, które dużo się uczą.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css?v=16">
+</head>
+<body>
+  <main class="stage">
+    <div class="phone" id="phone">
+      <div class="statusbar" aria-hidden="true"><span id="clock">9:41</span><span class="sb-icons"><i></i><i></i><i></i></span></div>
+      <div id="app" class="app"></div>
+      <div id="sheet-root"></div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </div>
+  </main>
+  <script src="assets/js/berry.js?v=16"></script>
+  <script src="assets/js/data.js?v=16"></script>
+  <script src="assets/js/cloud.js?v=16"></script>
+  <script src="assets/js/app.js?v=16"></script>
+</body>
+</html>
